@@ -1,0 +1,1169 @@
+/* HEADER STYLYNG*/
+body{
+    width: 100%;
+    height: 100vh;
+    background-color: #E8EBE4;
+}
+.header-container{
+    width: 100%;
+    height: 150px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: auto;
+    margin: 0 auto;
+    background-image: linear-gradient(#1E1E1E, #E8EBE4);
+}
+
+/*LEFT ICONS*/
+
+.header-container .left-content{
+    display: flex;
+    flex-direction: row;
+    margin: 0 auto;
+    justify-content: center;
+    align-items: center;
+}
+
+.header-container .left-content #side-menu{
+    width: 25px;
+    height: 25px;
+    margin-right: 50px;
+    cursor: pointer;
+}
+
+.header-container .left-content #side-menu img{ /*side menu icon*/
+    width: 100%;
+    height: 100%;
+    color: #1E1E1E;
+}
+
+.header-container .left-content #search{
+    width: 25px;
+    height: 25px;
+    margin-right: 50px;
+    cursor: pointer;
+}
+
+.header-container .left-content #search img{
+    width: 100%;
+    height: 100%;
+    color: #1E1E1E;
+}
+
+.header-container .left-content #notification{
+    width: 25px;
+    height: 25px;
+    margin-right: 75px;
+    cursor: pointer;
+}
+
+.header-container .left-content #notification img{
+    width: 100%;
+    height: 100%;
+    color: #1E1E1E;
+}
+
+/*LOGO --------------------------- ok*/
+.header-container .main-logo{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    width: 184px;
+    height: 84px;
+    background-color: #1E1E1E;
+    color:#E8EBE4;
+    font-weight:bolder;
+    font-size: 40px;
+}
+
+/*BOTOES ----------------------------------------------------------*/
+
+.header-container .header-buttons{
+    display: flex;
+    flex-direction: row;
+    margin: 0 auto;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.header-container .header-buttons .signin{
+    width: 130px;
+    height: 50px;
+    border: .5px solid #1E1E1E;
+    background-color: #E8EBE4;
+    color: #1E1E1E;
+    margin: auto;
+    cursor: pointer;
+}
+.header-container .header-buttons .signin .bibi-person{
+justify-items: center;
+align-content: center;
+}
+
+.header-container .header-buttons .subscribe{
+    width: 130px;
+    height: 50px;
+    border: .5px solid #E8EBE4;
+    background-color: #1E1E1E;
+    color: #E8EBE4;
+    margin: auto;
+    cursor: pointer;
+}
+
+/************************************************** WEATHER WIDGET *********************************************************/
+.time-weather{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    height: 40px;
+    margin-bottom: 1px;
+}
+
+/************************************************* PAGES LIST BAR ************************************************************/
+
+.pages-bar{
+    width: 100%;
+    height: 90px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.pages-bar .pages{
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    margin: 0 auto;
+    gap: 60px;
+}
+
+.pages-bar .pages .pages-list{
+    cursor: pointer;
+}
+
+/******************************************************MAIN SECTION*****************************************************/
+
+.main-section{
+    width: 100%;
+    height: 735px;
+    display: flex;
+    flex-direction: row;
+    padding: 10px 40px;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.main-section .container{
+    width: 50%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+/******************************************************HEADLINE*************************************************/
+
+.main-section .container .headline-img img{
+    width: 100%;
+}
+
+.main-section .container .headline-img p {
+    text-align: left;
+    padding: 3px;
+}
+
+#date {
+    font-size: 10px;
+    color: rgba(30, 30, 30, .5);
+}
+
+#main-headline{
+    font-size: 32px;
+    font-weight: bolder;
+    color: #1E1E1E;
+}
+
+#headline-description{
+    font-size: 15px;
+    font-weight: 400;
+    color: #1E1E1E;
+}
+
+/*****************************************************LATEST NEWS******************************************************/
+.main-section .container .latest-news{
+    width: 100%
+}
+
+.container .latest-news #title-latest{
+    font-size: 20px;
+    font-weight: bold;
+    display: inline-flex;
+    padding-bottom: 10px;
+}
+
+.container .latest-news .chevron{
+    display: inline-flex;
+    flex-direction: row;
+    border: .5px solid #1E1E1E;
+    border-radius: 50%;
+    width: 15px;
+    height: 15px;
+}
+
+.container .latest-news .chevron img{
+    margin-top: 2px;
+    margin-left: 2px;
+}
+/***************************************************IMAGES AND TEXTS******************************************************/
+/***************************************************GENERAL*************************************************************/
+.container .latest-news .news-list{
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+/*******************************************************GWYNETH*********************************************************/
+.container .latest-news .news-list .gwyneth{
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.gwyneth img{
+    cursor: pointer;
+    width: 280px;
+    height: 160px;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.gwyneth .text-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    flex: 1;
+    min-height: 50px;
+}
+
+.gwyneth .text-container p{
+    width: auto;
+    height: auto;
+    margin-left: 0px;
+    text-transform: capitalize;
+    font-weight: bold;
+    font-size: 20px;
+    cursor: pointer;
+    margin-bottom: 5px;
+}
+
+.appendix{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    align-items: center;
+    margin-top: auto;
+    padding-top: 10px;
+}
+
+.appendix img {
+  width: 15px;  
+  height: 15px; 
+}
+
+.appendix .reading-time,
+.appendix .comments{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 5px;
+}
+
+.appendix .reading-time .letter-size,
+.appendix .comments .letter-size{
+    font-size: 12px;
+    color: rgba(30, 30, 30, .5);
+    font-weight: normal;
+}
+
+.appendix .reading-time img #clock,
+.appendix .comments img #chat{
+    width: 16px;
+    height: 16px;
+    inherits: 0;
+    color: rgba(30, 30, 30, .5);
+}
+.appendix p{
+    font-size: 14px;
+    font-weight: normal;
+    text-transform: none;
+    margin: 0;
+}
+
+/***************************************************************TESLA************************************************/
+.container .latest-news .news-list .tesla{
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.tesla img{
+    cursor: pointer;
+    width: 280px;
+    height: 160px;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.tesla .text-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    flex: 1;
+    min-height: 50px;
+}
+
+.tesla .text-container p{
+    width: auto;
+    height: auto;
+    margin-left: 0px;
+    text-transform: capitalize;
+    font-weight: bold;
+    font-size: 20px;
+    cursor: pointer;
+    margin-bottom: 5px;
+}
+
+.appendix{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    align-items: center;
+    margin-top: auto;
+    padding-top: 10px;
+}
+
+.appendix img {
+  width: 15px;  /* Define a largura do ícone */
+  height: 15px; /* Define a altura do ícone */
+}
+
+.appendix .reading-time,
+.appendix .comments{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 5px;
+    font-size: 14px;
+    color: #555
+}
+
+.appendix .reading-time img #clock,
+.appendix .comments img #chat{
+    width: 16px;
+    height: 16px;
+    inherits: 0;
+}
+.appendix p{
+    font-size: 14px;
+    font-weight: normal;
+    text-transform: none;
+    margin: 0;
+}
+
+/***********************************************************NIKE********************************************************/
+.container .latest-news .news-list .nike{
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.nike img{
+    cursor: pointer;
+    width: 280px;
+    height: 160px;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.nike .text-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    flex: 1;
+    min-height: 50px;
+}
+
+.nike .text-container p{
+    width: auto;
+    height: auto;
+    margin-left: 0px;
+    text-transform: capitalize;
+    font-weight: bold;
+    font-size: 20px;
+    cursor: pointer;
+    margin-bottom: 5px;
+}
+
+.appendix{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    align-items: center;
+    margin-top: auto;
+    padding-top: 10px;
+}
+
+.appendix img {
+  width: 15px;  /* Define a largura do ícone */
+  height: 15px; /* Define a altura do ícone */
+}
+
+.appendix .reading-time,
+.appendix .comments{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 5px;
+    font-size: 14px;
+    color: #555
+}
+
+.appendix .reading-time img #clock,
+.appendix .comments img #chat{
+    width: 16px;
+    height: 16px;
+    inherits: 0;
+}
+.appendix p{
+    font-size: 14px;
+    font-weight: normal;
+    text-transform: none;
+    margin: 0;
+}
+/*************************************************** DIVIDER ***********************************************************/
+
+.divider{
+    border: 1px solid rgba(85, 85, 85, 0.3);
+    width: 350px;
+    margin: 0 auto 120px;
+}
+
+/*************************************************** MIDDLE SECTION  -  LEFT SIDE *******************************************************/
+/*************************************************** FINALIZADO *******************************************************/
+.middle-section{
+    width: 100%;
+    height: 950px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: row;
+    padding: 0 40px;
+    justify-content: space-between;
+}
+
+
+.middle-container{
+    width: 50%;
+    height: 1100px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: row;
+    justify-content:space-between;
+}
+
+.middle-container .blocks-container{
+    width: 100%;
+    height: auto;
+    display: flex;
+    
+}
+
+.middle-container .blocks-container .blocks{
+    width: 100%;
+    height: 1000px;
+    display: flex;
+    flex-flow: wrap;
+    justify-content: center;
+    margin: 0;
+    gap: 0px 90px;
+}
+
+.middle-container .blocks-container .blocks .block{
+    width: 270px;
+    height: 270px;
+    margin: 0;  
+}
+
+.middle-container .blocks-container .blocks .block img{
+    width: 100%;
+    height: 100%;
+}
+
+.middle-container .blocks-container .blocks .block .subtitle{
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    text-transform: uppercase;
+    font-weight: bolder;
+    font-size: 20px;
+    margin-top: 20px;
+}
+
+.middle-container .blocks-container .blocks .block .appendix{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    align-items: center;
+    margin-top: auto;
+    padding-top: 10px;
+}
+
+.middle-container .blocks-container .blocks .block .appendix img {
+  width: 15px;
+  height: 15px;
+}
+
+.middle-container .blocks-container .blocks .block
+.appendix .reading-time,
+.appendix .comments{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 5px;
+    font-size: 14px;
+    color: #555
+}
+
+.middle-container .blocks-container .blocks .block
+.appendix .reading-time img #clock,
+.appendix .comments img #chat{
+    width: 16px;
+    height: 16px;
+}
+.middle-container .blocks-container .blocks .block
+.appendix p{
+    font-size: 14px;
+    font-weight: normal;
+    text-transform: none;
+    margin: 0;
+}
+
+/*************************************************** MIDDLE SECTION  -  RIGHT SIDE *******************************************************/
+
+.middle-right-container{
+    width: 532px;
+    height: 1000px;
+    display: flex;
+    flex-direction: column;
+    margin: 0 auto;
+}
+
+.middle-right-container .center-container{
+    width: 100%;
+    height: 1000px;
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+}
+
+.middle-right-container .center-container .first-container{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 1000px;
+    margin: 0 auto;
+    flex-wrap: wrap;
+    align-content: center;
+}
+
+.middle-right-container .center-container .first-container .most-popular-sports{
+    display: flex;
+    flex-direction: column;
+    margin: 0 auto;
+    width: 100%;
+    height: 100%;
+}
+
+.middle-right-container .center-container .first-container .most-popular-sports #section-title{
+    display: flex;
+    flex-direction: column;
+    text-transform: uppercase;
+    font-size: 20px;
+    font-weight: bolder;
+    text-align: center;
+    margin-bottom: 33px;
+}
+
+.middle-right-container .center-container .first-container .most-popular-sports .news-blocks{
+    display: flex;
+    flex-direction: column;
+    margin: 0 auto;
+    width: 100%;
+    height: 100%;
+    gap: 35px;
+    list-style: none;
+}
+
+.middle-right-container .center-container .first-container .most-popular-sports .news-blocks .list-item img{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin: auto;
+    padding-bottom: 15px;
+    cursor: pointer;
+}
+
+.middle-right-container .center-container .first-container .most-popular-sports .news-blocks .list-item .metadata-1{
+    display: flex;
+    flex-direction: column;
+    width: 250px;
+    justify-content: center;
+    margin: auto;
+    align-items: center;
+    text-align: center;
+    text-transform: uppercase;;
+    font-size: 15px;
+    font-weight: bold;
+    padding-bottom: 15px;
+    cursor: pointer;
+}
+
+.middle-right-container .center-container .first-container .most-popular-sports .news-blocks .list-item .read-more{
+    display: flex;
+    flex-direction: column;
+    width: 88px;
+    justify-content: center;
+    margin: auto;
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 13px;
+    font-weight: 400;
+    color:rgba(85, 85, 85, 0.3);
+    padding-top: 7px;
+    padding-bottom: 15px;
+    cursor: pointer;
+}
+
+.middle-right-container .center-container .first-container .most-popular-sports .news-blocks .list-item .middle-divider{
+    display: flex;
+    flex-direction: column;
+    border: 1px solid rgba(85, 85, 85, 0.3);
+    width: 50px;
+    margin: 0 auto;
+    margin-bottom: 30px;
+}
+
+/************************************************* SCOREBOX *******************************************************/
+.middle-section .score-box{
+    width: 353px;
+    height: 1100px;
+    display: flex;
+    flex-direction: column;
+    margin: 0 auto;
+    justify-content: flex-start;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.middle-section .score-box .scorebox-container{
+   display: flex;
+    flex-direction: column;
+    width: auto;
+    margin: 0 auto;
+}
+
+.middle-section .score-box .scorebox-container .scorebox-title{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 20px;
+    font-weight: bolder;
+}
+
+.middle-section .score-box .scorebox-container .scorebox-content .sb-subtitle{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 100%;
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 12px;
+    font-weight: bolder;
+    margin-top: 66px;
+}
+
+.middle-section .score-box .scorebox-container .scorebox-content .scores-container{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.middle-section .score-box .scorebox-container .scorebox-content .scores-container .hawks-score{
+    display: flex;
+    flex-direction: column;
+    width: 55px;
+    height: auto;
+    justify-content: center;
+    align-items: center;
+    margin-top: 16px;
+    text-transform: capitalize;
+    font-weight: bold;
+}
+
+.middle-section .score-box .scorebox-container .scorebox-content .scores-container .celtics-score{
+    display: flex;
+    flex-direction: column;
+    width: 55px;
+    height: auto;
+    justify-content: center;
+    align-items: center;
+    margin-top: 16px;
+    text-transform: capitalize;
+    font-weight: bold;
+}
+
+.middle-section .score-box .scorebox-container .scorebox-content .scores-container .score-ranking{
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-evenly;
+    text-transform: uppercase;
+    font-weight: bolder;
+    font-size: 16px;
+    gap: 10px;
+}
+
+.middle-section .score-box .scorebox-container .scorebox-content .buttons{
+    width: 100%;
+    height: 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-top: 20px;
+    gap: 10px;
+    
+}
+
+.middle-section .score-box .scorebox-container .scorebox-content .buttons .btn{
+    width: 90px;
+    height: 30px;
+    background-color: #ffffff;
+    border: .3px solid #1E1E1E;
+    color:#1E1E1E;
+    font-weight: bolder;
+    font-size: 10px;
+}
+
+.middle-section .score-box .scorebox-container .arrow-down{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 32px;
+}
+
+/************************************************* LAST SECTION *******************************************************/
+
+.last-section{
+    width: 100%;
+    height: 552px;
+    display: flex;
+    flex-direction: column;
+    margin-top: 56px;
+    padding: 20px 40px 0px 40px;
+}
+
+.last-section .central-container{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    gap: 52px;
+}
+
+.last-section .central-container .first-content{
+    width: 50%;
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+}
+
+.last-section .central-container .first-content img{
+    width: 100%;
+    height: 100%;
+}
+
+.last-section .central-container .first-content .food-subtitle{
+    display: flex;
+    width: 100%;
+    text-align: left;
+    text-transform: uppercase;
+    font-weight: bolder;
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+.last-section .central-container .second-content{
+    width: 50%;
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+}
+
+.last-section .central-container .second-content img{
+    width: 100%;
+    height: 100%;
+}
+
+.last-section .central-container .second-content .science-subtitle{
+    display: flex;
+    width: 100%;
+    text-align: left;
+    text-transform: uppercase;
+    font-weight: bolder;
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+.last-section .central-container .market-index{
+    width: 356px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: left;
+}
+
+.last-section .central-container .market-index .market-title{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 16px;
+    font-weight: bolder;
+    margin-bottom: 10px;
+}
+
+.last-section .central-container .market-index .indexes-container{
+    width: 356px;
+    height: 350px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.last-section .central-container .market-index .indexes-container .index{
+    width: 320px;
+    height: 52px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: #14110F;
+    border-radius: 15px;
+}
+
+.last-section .central-container .market-index .indexes-container .index .index-content{
+    width: 60%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    font-weight: bolder;
+    font-size: 16px;
+    text-transform: uppercase;
+}
+
+.last-section .central-container .market-index .indexes-container .index .index-content .index-name{
+    color:#E8EBE4;
+}
+
+.last-section .central-container .market-index .indexes-container .index .index-content .sep{
+    color: #3EC300;
+}
+
+.last-section .central-container .market-index .indexes-container .index .index-content .b500{
+    color: #3EC300;
+}
+
+.last-section .central-container .market-index .indexes-container .index .index-content .dow{
+    color: #E71D36;
+}
+
+.last-section .central-container .market-index .indexes-container .index .index-content .nikkei{
+    color: #E71D36;
+}
+
+.last-section .central-container .market-index .indexes-container .index .index-content .hang{
+    color: #3EC300;
+}
+
+/*******************************************FOOTER*******************************************************/
+footer{
+    width: 100%;
+    height: 588px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+}
+
+footer .footer-container{
+    width: 100%;
+    height: 588px;
+    margin: 0 auto;
+    padding: 20px 40px;
+    display: flex;
+    flex-direction: column;
+    background-color: #1E1E1E;
+}
+
+footer .footer-container .brand{
+    width: 144px;
+    height: 74px;
+    display: flex;
+    margin-left: 46px;
+    margin-top: 23px;
+    background-color: #E8EBE4;
+    justify-content: center;
+    align-items: center;
+    font-size: 33px;
+    font-weight: 900;
+}
+
+.footer-container .info-columns{
+    width: 100%;
+    height: 241px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    margin: 20px 0;
+}
+
+.footer-container .info-columns .membership{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.footer-container .info-columns .membership .membership-title{
+    font-size: 16px;
+    font-weight: bold;
+    color:#E8EBE4;
+    text-transform: uppercase;
+}
+
+.footer-container .info-columns .membership .membership-options{
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    text-transform: capitalize;
+    color:#E8EBE4;
+    cursor: pointer;
+}
+
+.footer-container .info-columns .customer-service{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.footer-container .info-columns .customer-service .customer-title{
+    font-size: 16px;
+    font-weight: bold;
+    color:#E8EBE4;
+    text-transform: uppercase;
+}
+
+.footer-container .info-columns .customer-service .customer-options{
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    text-transform: capitalize;
+    color:#E8EBE4;
+    cursor: pointer;
+}
+
+.footer-container .info-columns .toolsnfeatures{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.footer-container .info-columns .toolsnfeatures .tools-title{
+    font-size: 16px;
+    font-weight: bold;
+    color:#E8EBE4;
+    text-transform: uppercase;
+}
+
+.footer-container .info-columns .toolsnfeatures .tools-options{
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    text-transform: capitalize;
+    color:#E8EBE4;
+    cursor: pointer;
+}
+
+.footer-container .info-columns .ads{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.footer-container .info-columns .ads .ads-title{
+    font-size: 16px;
+    font-weight: bold;
+    color:#E8EBE4;
+    text-transform: uppercase;
+}
+
+.footer-container .info-columns .ads .ads-options{
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    text-transform: capitalize;
+    color:#E8EBE4;
+    cursor: pointer;
+}
+
+.footer-container .info-columns .more{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.footer-container .info-columns .more .more-title{
+    font-size: 16px;
+    font-weight: bold;
+    color:#E8EBE4;
+    text-transform: uppercase;
+}
+
+.footer-container .info-columns .more .more-options{
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    text-transform: capitalize;
+    color:#E8EBE4;
+    cursor: pointer;
+}
+
+.footer-container .social-media{
+    width: 100%;
+    height: 10px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    margin: 20px 0;
+}
+
+.footer-container .social-media .icons-container{
+    width: 100%;
+    height: 40px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer-container .social-media .icons-container .social-icons{
+    list-style-type: none;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 15px;
+    color:#E8EBE4;
+    cursor: pointer;
+}
+
+.footer-container .copyright{
+    width: 100%;
+    height: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.footer-container .copyright .copyright-container{
+    width: 100%;
+    height: 40px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer-container .copyright .copyright-container .copyright-list{
+    list-style-type: none;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    color:#E8EBE4;
+    cursor: pointer;
+    margin-bottom: 10px;
+    font-size: 10px;
+}
+
+.footer-container .copyright .copyright-text{
+    color:#E8EBE4;
+    cursor: pointer;
+    font-size: 10px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
